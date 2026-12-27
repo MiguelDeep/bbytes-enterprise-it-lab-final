@@ -1,4 +1,4 @@
-# BBytes Enterprise IT Lab · Aula 04
+# BBytes Enterprise IT Lab · Final
 
 **Help Desk com GLPI** · Miguel Nanga Manuel
 
